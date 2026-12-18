@@ -1,0 +1,18 @@
+{
+  "experiment": "Visit-with-Us-Wellness-Package",
+  "model": "RandomForestClassifier",
+  "cv": "StratifiedKFold(n_splits=5)",
+  "best_parameters": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1,
+    "model__n_estimators": 350
+  },
+  "metrics": {
+    "accuracy": 0.900373599003736,
+    "precision": 0.9411764705882353,
+    "recall": 0.5161290322580645,
+    "f1": 0.6666666666666666,
+    "roc_auc": 0.9677568697729987,
+    "best_cv_roc_auc": 0.9522075900767082
+  }
+}
